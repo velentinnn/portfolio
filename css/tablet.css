@@ -1,0 +1,21 @@
+@media (max-width: 992px) {
+
+  .header {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .about_mee {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .what_i_do {
+    flex-direction: column;
+  }
+
+  .project > div {
+    flex-direction: column;
+  }
+
+}
